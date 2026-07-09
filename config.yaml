@@ -1,0 +1,13 @@
+# Application configuration
+
+database:
+  db_name: "database/chat_history.db"
+
+logging:
+  level: "INFO"
+  file: "logs/chatbot.log"
+
+ui:
+  app_name: "AI-Powered Chatbot v2"
+  bot_avatar: "🤖"
+  user_avatar: "👤"

@@ -1,0 +1,39 @@
+{
+  "intents": [
+    {
+      "intent": "greetings",
+      "patterns": ["hello", "hi", "hey there", "good morning", "good evening", "howdy", "what's up", "hi bot"],
+      "response": "Hello! How can I help you today?"
+    },
+    {
+      "intent": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "catch you later", "i am leaving", "bye bot"],
+      "response": "Goodbye! Have a great day ahead!"
+    },
+    {
+      "intent": "jokes",
+      "patterns": ["tell me a joke", "make me laugh", "say something funny", "do you know any jokes?", "joke please"],
+      "response": "Why do programmers prefer dark mode? Because light attracts bugs!"
+    },
+    {
+      "intent": "programming",
+      "patterns": ["how to learn python", "what is machine learning", "teach me coding", "python help", "what is an array"],
+      "response": "Programming is a great skill! If you have a specific question, I'd be happy to forward it to my AI brain for a detailed answer."
+    },
+    {
+      "intent": "education",
+      "patterns": ["what is an internship", "how to study effectively", "recommend a book", "help me with my homework", "what is computer science"],
+      "response": "Education is the key to success. Feel free to ask a specific question, and I'll consult my deeper AI knowledge."
+    },
+    {
+      "intent": "internship",
+      "patterns": ["how to get an internship", "i am looking for an internship", "internship tips", "resume for internship", "internship help"],
+      "response": "Getting an internship is all about building projects (like this chatbot!) and networking. I can ask Gemini for a detailed plan if you'd like!"
+    },
+    {
+      "intent": "weather",
+      "patterns": ["what is the weather", "is it going to rain", "temperature today", "how hot is it", "weather forecast"],
+      "response": "I am currently not connected to a live weather API, but I hope it's sunny wherever you are!"
+    }
+  ]
+}

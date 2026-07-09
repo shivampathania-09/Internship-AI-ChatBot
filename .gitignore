@@ -1,0 +1,17 @@
+# Security and Environment
+.env
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Logs
+logs/
+
+# Machine Learning Artifacts
+models/*.pkl
+
+# Virtual Environment
+venv/
+env/
